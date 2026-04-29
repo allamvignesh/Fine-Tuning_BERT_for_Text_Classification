@@ -1,0 +1,24 @@
+Generative AI tool (ChatGPT) was used in the following stages of the project:
+    Ideation and Conceptual Clarification
+    Clarifying theoretical concepts such as temperature scaling, confidence calibration, expected calibration error (ECE), and selective classification.
+    Discussing evaluation strategies for domain shift and reject mechanisms.
+
+    Code Structuring and Debugging
+    Assistance with resolving isolated implementation issues (e.g., data loading, plotting, threshold analysis formatting).
+    Guidance on organizing training loops and evaluation pipelines.
+
+    Visualization and Presentation Preparation
+    Suggestions for structuring slides.
+    Refining explanations of methodological choices.
+    Improving clarity and phrasing of technical descriptions.
+
+AI tools were not used to generate a complete solution to the assignment. The following components were independently designed, implemented, and validated by the authors:
+    Fine-tuning the BERT model
+    Dataset preprocessing and cleaning
+    Custom modern dataset collection
+    Calibration implementation and evaluation
+    Threshold-based rejection mechanism
+    Experimental setup and hyperparameter choices
+    All result analysis and interpretation
+
+All AI-generated suggestions were critically reviewed before integration. The final solution substantially extends beyond baseline AI-generated outputs and reflects the authors’ independent technical understanding.
